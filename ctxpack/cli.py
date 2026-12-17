@@ -121,7 +121,8 @@ def main(argv=None):
     else:
         out_path = Path(args.output)
         out_path.parent.mkdir(parents=True, exist_ok=True)
-        out_path.write_text(text, encoding="utf-8", newline="\n")
+        with open(out_path, "w", encoding="utf-8", newline="\n") as fh:
+            fh.write(text)
         summary_target = sys.stdout
         output_name = args.output
     if not args.quiet:
