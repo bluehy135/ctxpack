@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ctxpack"
+version = "1.0.0"
+description = "Pack a repository into a single LLM-friendly context file with token estimates (zero dependencies)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "bluehy135" }]
+keywords = ["llm", "context", "ai", "cli", "repository", "prompt", "developer-tools"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://github.com/bluehy135/ctxpack"
+Repository = "https://github.com/bluehy135/ctxpack"
+Issues = "https://github.com/bluehy135/ctxpack/issues"
+
+[project.scripts]
+ctxpack = "ctxpack.cli:main"
+
+[tool.setuptools]
+packages = ["ctxpack"]
